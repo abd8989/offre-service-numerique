@@ -13,7 +13,7 @@
         path: counterPath
     };
 
-    fetch(`${counterOrigin}/counter/${encodeURIComponent(counterPath)}.json`)
+    fetch(`${counterOrigin}/counter/TOTAL.json`)
         .then(response => {
             if (!response.ok) throw new Error('Counter unavailable');
             return response.json();
