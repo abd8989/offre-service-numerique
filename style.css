@@ -34,3 +34,17 @@ header,.institution{background:#fff}.hero{background:#fbe6dd;color:#241e1b}.hero
     font-weight: 600;
     color: #EF7757;
 }
+
+/* Date de dernière mise à jour du site */
+.last-update {
+    text-align: center;
+    font-size: 0.8rem;
+    opacity: 0.85;
+    margin: 4px 0 12px;
+}
+
+.last-update time {
+    font-weight: 600;
+    color: #EF7757;
+    font-variant-numeric: tabular-nums;
+}
