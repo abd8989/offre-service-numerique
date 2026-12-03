@@ -1,0 +1,24 @@
+/* Independent spectral selectors. Existing site palette is unchanged. */
+.spectral-switch{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.1rem;border:1px solid currentColor;border-radius:.65rem;padding:.65rem 1rem;margin:1rem 0 .45rem}
+.spectral-switch legend{font-weight:600;padding:0 .4rem}
+.spectral-switch label{display:flex;align-items:center;gap:.4rem;cursor:pointer;font-weight:600}
+.spectral-switch input{accent-color:#ef7757}
+.spectral-note{margin:.5rem 0 1rem}
+.spectral-unavailable{padding:2rem 1rem;text-align:center;border:1px dashed #aaa;border-radius:.5rem;min-height:6rem}
+.spectral-unavailable[hidden]{display:none}
+
+.spectral-switch select{font:inherit;padding:.3rem .55rem;border:1px solid currentColor;border-radius:.35rem;background:#fff;color:#222}.spectral-switch select:disabled{opacity:.55}
+
+/* NIR-only scientific context; local to the two spectral selectors. */
+.nir-context[hidden]{display:none!important}
+.nir-context{margin:.65rem 0 1.15rem;padding:.85rem 1rem;border:1px solid rgba(239,119,87,.48);border-left:3px solid #ef7757;border-radius:.5rem;background:rgba(239,119,87,.065);overflow-wrap:anywhere}
+.nir-purpose{margin:0 0 .45rem;line-height:1.55;font-size:.92rem}
+.nir-method summary{cursor:pointer;font-weight:650;font-size:.9rem}
+.nir-method summary:focus-visible{outline:2px solid #ef7757;outline-offset:3px}
+.nir-method-body{padding-top:.6rem;font-size:.88rem;line-height:1.6}
+.nir-method-body h4{margin:.8rem 0 .25rem;font-size:1rem}
+.nir-method-body p{margin:.3rem 0 .65rem}
+.nir-refs{margin:.3rem 0 .65rem;padding-left:1.3rem}
+.nir-refs li{margin:.35rem 0}
+.nir-method-body a{text-decoration:underline;text-underline-offset:.15em}
+.nir-scope{border-top:1px solid rgba(239,119,87,.4);padding-top:.65rem}
